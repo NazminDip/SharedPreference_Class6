@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:background="@color/white"
+    tools:context=".MainActivity">
+<!-- TITLE-->
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Shared Preference"
+        android:textColor="@color/purple"
+        android:textSize="30sp"
+        android:textStyle="bold"
+          android:layout_marginTop="50dp"
+        android:textAlignment="center"
+        android:padding="6dp"
+ />
+    <!-- EDIT TEXT-->
+    <EditText
+        android:id="@+id/editTv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Note"
+        android:textColor="@color/purple"
+        android:textSize="18sp"
+        android:textStyle="normal"
+        android:textAlignment="center"
+        android:paddingHorizontal="10dp"
+        android:layout_marginTop="10dp"
+        />
+<!-- Button-->
+    <Button
+        android:id="@+id/saveBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Note"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:text="Save"
+        android:backgroundTint="@color/purple"
+        android:textStyle="normal"
+        android:textAlignment="center"
+        android:paddingHorizontal="10dp"
+        android:layout_marginTop="20dp"
+        />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_marginTop="10dp"
+        tools:listitem="@layout/item_note"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+    </androidx.recyclerview.widget.RecyclerView>
+<!--    &lt;!&ndash; TextNote&ndash;&gt;-->
+<!--    <TextView-->
+<!--        android:id="@+id/noteTv"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Shared Preference"-->
+<!--        android:textColor="@color/purple"-->
+<!--        android:textSize="30sp"-->
+<!--        android:textStyle="bold"-->
+<!--        android:textAlignment="center"-->
+<!--        android:padding="6dp"-->
+<!--        android:layout_marginTop="80dp"-->
+<!--        />-->
+</LinearLayout>
